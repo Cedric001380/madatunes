@@ -1,0 +1,44 @@
+name: madatunes
+description: "Projet de musique premium et broadcast locaux MadaTunes."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  audioplayers: ^6.0.0
+
+  # Base de données moderne Isar
+  isar: ^3.1.0+1
+  isar_flutter_libs: ^3.1.0+1
+  path_provider: ^2.1.1
+  just_audio: ^0.10.5
+  just_audio_background: ^0.0.1-beta.15
+  shelf: ^1.4.2
+  nsd: ^5.0.1
+
+  # Gestion des permissions et scan de la musique locale
+  permission_handler: ^11.3.1
+  on_audio_query: ^2.9.0
+  share_plus: ^10.1.4
+  http: ^1.2.1
+  youtube_explode_dart: ^2.3.1
+  mqtt_client: ^10.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+  # Générateurs pour Isar
+  isar_generator: ^3.1.0+1
+  build_runner: ^2.4.8
+
+flutter:
+  uses-material-design: true

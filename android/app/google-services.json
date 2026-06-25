@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "823239323918",
+    "project_id": "madatunes-62788",
+    "storage_bucket": "madatunes-62788.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:823239323918:android:458520ebf578231521a75f",
+        "android_client_info": {
+          "package_name": "com.example.madatunes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTFvFae_R72OSlZkOnW-DK38Fkt_8ayuc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
